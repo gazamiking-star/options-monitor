@@ -1,0 +1,118 @@
+{
+  "symbol": "SNDK",
+  "name": "Sandisk Corporation",
+  "spot": 86.2,
+  "expiry": "2026-12-18",
+  "dte": 2.6,
+  "maxPain": 106.25,
+  "distance_to_max_pain_pct": 23.26,
+  "atm_strike": 86.25,
+  "atm_call_iv": 0.002,
+  "atm_put_iv": 0,
+  "atm_gamma": 6.7202,
+  "call_wall_all": {
+    "strike": 200,
+    "oi": 18729
+  },
+  "put_wall_all": {
+    "strike": 75,
+    "oi": 45482
+  },
+  "call_wall_near": {
+    "strike": 90,
+    "oi": 10892
+  },
+  "put_wall_near": {
+    "strike": 75,
+    "oi": 45482
+  },
+  "top_call_oi": [
+    {
+      "strike": 200,
+      "oi": 18729
+    },
+    {
+      "strike": 187.5,
+      "oi": 16984
+    },
+    {
+      "strike": 162.5,
+      "oi": 16930
+    },
+    {
+      "strike": 150,
+      "oi": 15664
+    },
+    {
+      "strike": 441.25,
+      "oi": 15558
+    }
+  ],
+  "top_put_oi": [
+    {
+      "strike": 75,
+      "oi": 45482
+    },
+    {
+      "strike": 10,
+      "oi": 33675
+    },
+    {
+      "strike": 25,
+      "oi": 22980
+    },
+    {
+      "strike": 26.25,
+      "oi": 21902
+    },
+    {
+      "strike": 87.5,
+      "oi": 19008
+    }
+  ],
+  "top_call_volume": [
+    {
+      "strike": 100,
+      "vol": 16245
+    },
+    {
+      "strike": 90,
+      "vol": 13161
+    },
+    {
+      "strike": 95,
+      "vol": 11742
+    },
+    {
+      "strike": 105,
+      "vol": 7924
+    },
+    {
+      "strike": 110,
+      "vol": 6103
+    }
+  ],
+  "top_put_volume": [
+    {
+      "strike": 75,
+      "vol": 7574
+    },
+    {
+      "strike": 80,
+      "vol": 7211
+    },
+    {
+      "strike": 90,
+      "vol": 7169
+    },
+    {
+      "strike": 70,
+      "vol": 6425
+    },
+    {
+      "strike": 85,
+      "vol": 5215
+    }
+  ],
+  "captured_at_kst": "2026-12-15T19:33:35+09:00"
+}
