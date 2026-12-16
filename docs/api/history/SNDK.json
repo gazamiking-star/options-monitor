@@ -1,123 +1,5 @@
 [
   {
-    "captured_at_kst": "2026-10-01T03:16:30+09:00",
-    "symbol": "SNDK",
-    "name": "Sandisk Corporation",
-    "spot": 1743.365,
-    "expiry": "2026-10-02",
-    "dte": 1.2,
-    "maxPain": 1700.0,
-    "distance_to_max_pain_pct": -2.49,
-    "atm_strike": 1745,
-    "atm_call_iv": 0.7351,
-    "atm_put_iv": 0.8527,
-    "atm_gamma": 0.0053,
-    "call_wall_near": {
-      "strike": 2000,
-      "oi": 7002
-    },
-    "put_wall_near": {
-      "strike": 1600,
-      "oi": 2112
-    },
-    "call_wall_all": {
-      "strike": 2000,
-      "oi": 7002
-    },
-    "put_wall_all": {
-      "strike": 1600,
-      "oi": 2112
-    },
-    "top_call_oi": [
-      {
-        "strike": 2000,
-        "oi": 7002
-      },
-      {
-        "strike": 1900,
-        "oi": 2566
-      },
-      {
-        "strike": 1800,
-        "oi": 1774
-      },
-      {
-        "strike": 1600,
-        "oi": 1764
-      },
-      {
-        "strike": 1950,
-        "oi": 1344
-      }
-    ],
-    "top_put_oi": [
-      {
-        "strike": 1600,
-        "oi": 2112
-      },
-      {
-        "strike": 900,
-        "oi": 1731
-      },
-      {
-        "strike": 1000,
-        "oi": 1609
-      },
-      {
-        "strike": 1500,
-        "oi": 1476
-      },
-      {
-        "strike": 1700,
-        "oi": 1338
-      }
-    ],
-    "top_call_volume": [
-      {
-        "strike": 1750,
-        "vol": 3907
-      },
-      {
-        "strike": 2000,
-        "vol": 3296
-      },
-      {
-        "strike": 1900,
-        "vol": 3226
-      },
-      {
-        "strike": 1740,
-        "vol": 3136
-      },
-      {
-        "strike": 1700,
-        "vol": 2576
-      }
-    ],
-    "top_put_volume": [
-      {
-        "strike": 1700,
-        "vol": 1619
-      },
-      {
-        "strike": 1740,
-        "vol": 1295
-      },
-      {
-        "strike": 1600,
-        "vol": 936
-      },
-      {
-        "strike": 1750,
-        "vol": 726
-      },
-      {
-        "strike": 1650,
-        "vol": 721
-      }
-    ]
-  },
-  {
     "captured_at_kst": "2026-10-01T07:28:14+09:00",
     "symbol": "SNDK",
     "name": "Sandisk Corporation",
@@ -11324,6 +11206,124 @@
       {
         "strike": 225,
         "vol": 3500
+      }
+    ]
+  },
+  {
+    "captured_at_kst": "2026-12-17T06:31:03+09:00",
+    "symbol": "SNDK",
+    "name": "Sandisk Corporation",
+    "spot": 92.01,
+    "expiry": "2026-12-18",
+    "dte": 1.1,
+    "maxPain": 100.0,
+    "distance_to_max_pain_pct": 8.68,
+    "atm_strike": 92.5,
+    "atm_call_iv": 1.1514,
+    "atm_put_iv": 1.1543,
+    "atm_gamma": 0.0684,
+    "call_wall_near": {
+      "strike": 100,
+      "oi": 16454
+    },
+    "put_wall_near": {
+      "strike": 87.5,
+      "oi": 18260
+    },
+    "call_wall_all": {
+      "strike": 200,
+      "oi": 18729
+    },
+    "put_wall_all": {
+      "strike": 75,
+      "oi": 45733
+    },
+    "top_call_oi": [
+      {
+        "strike": 200,
+        "oi": 18729
+      },
+      {
+        "strike": 162.5,
+        "oi": 16936
+      },
+      {
+        "strike": 187.5,
+        "oi": 16917
+      },
+      {
+        "strike": 100,
+        "oi": 16454
+      },
+      {
+        "strike": 150,
+        "oi": 15624
+      }
+    ],
+    "top_put_oi": [
+      {
+        "strike": 75,
+        "oi": 45733
+      },
+      {
+        "strike": 10,
+        "oi": 33680
+      },
+      {
+        "strike": 25,
+        "oi": 22980
+      },
+      {
+        "strike": 26.25,
+        "oi": 21901
+      },
+      {
+        "strike": 62.5,
+        "oi": 19253
+      }
+    ],
+    "top_call_volume": [
+      {
+        "strike": 100,
+        "vol": 17293
+      },
+      {
+        "strike": 90,
+        "vol": 16092
+      },
+      {
+        "strike": 95,
+        "vol": 15649
+      },
+      {
+        "strike": 105,
+        "vol": 6561
+      },
+      {
+        "strike": 88,
+        "vol": 5063
+      }
+    ],
+    "top_put_volume": [
+      {
+        "strike": 85,
+        "vol": 9771
+      },
+      {
+        "strike": 90,
+        "vol": 8464
+      },
+      {
+        "strike": 80,
+        "vol": 6496
+      },
+      {
+        "strike": 88.75,
+        "vol": 5779
+      },
+      {
+        "strike": 75,
+        "vol": 5461
       }
     ]
   }
