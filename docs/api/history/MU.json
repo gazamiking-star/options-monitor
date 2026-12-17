@@ -1,123 +1,5 @@
 [
   {
-    "captured_at_kst": "2026-10-02T03:41:54+09:00",
-    "symbol": "MU",
-    "name": "Micron Technology, Inc.",
-    "spot": 1083.0,
-    "expiry": "2026-10-02",
-    "dte": 0.5,
-    "maxPain": 1035.0,
-    "distance_to_max_pain_pct": -4.43,
-    "atm_strike": 1082.5,
-    "atm_call_iv": 0.4065,
-    "atm_put_iv": 0.6068,
-    "atm_gamma": 0.0245,
-    "call_wall_near": {
-      "strike": 1100,
-      "oi": 13408
-    },
-    "put_wall_near": {
-      "strike": 1000,
-      "oi": 8748
-    },
-    "call_wall_all": {
-      "strike": 1100,
-      "oi": 13408
-    },
-    "put_wall_all": {
-      "strike": 200,
-      "oi": 21620
-    },
-    "top_call_oi": [
-      {
-        "strike": 1100,
-        "oi": 13408
-      },
-      {
-        "strike": 1200,
-        "oi": 12742
-      },
-      {
-        "strike": 1070,
-        "oi": 9786
-      },
-      {
-        "strike": 1150,
-        "oi": 7742
-      },
-      {
-        "strike": 1250,
-        "oi": 6324
-      }
-    ],
-    "top_put_oi": [
-      {
-        "strike": 200,
-        "oi": 21620
-      },
-      {
-        "strike": 540,
-        "oi": 20304
-      },
-      {
-        "strike": 600,
-        "oi": 19992
-      },
-      {
-        "strike": 650,
-        "oi": 10474
-      },
-      {
-        "strike": 1000,
-        "oi": 8748
-      }
-    ],
-    "top_call_volume": [
-      {
-        "strike": 1100,
-        "vol": 65151
-      },
-      {
-        "strike": 1070,
-        "vol": 31472
-      },
-      {
-        "strike": 1200,
-        "vol": 30229
-      },
-      {
-        "strike": 1150,
-        "vol": 27742
-      },
-      {
-        "strike": 1050,
-        "vol": 24554
-      }
-    ],
-    "top_put_volume": [
-      {
-        "strike": 1000,
-        "vol": 25281
-      },
-      {
-        "strike": 980,
-        "vol": 23539
-      },
-      {
-        "strike": 1050,
-        "vol": 15861
-      },
-      {
-        "strike": 650,
-        "vol": 14058
-      },
-      {
-        "strike": 1030,
-        "vol": 13975
-      }
-    ]
-  },
-  {
     "captured_at_kst": "2026-10-02T08:00:01+09:00",
     "symbol": "MU",
     "name": "Micron Technology, Inc.",
@@ -11324,6 +11206,124 @@
       {
         "strike": 820,
         "vol": 3663
+      }
+    ]
+  },
+  {
+    "captured_at_kst": "2026-12-18T07:22:30+09:00",
+    "symbol": "MU",
+    "name": "Micron Technology, Inc.",
+    "spot": 859.81,
+    "expiry": "2026-12-18",
+    "dte": 0.5,
+    "maxPain": 720.0,
+    "distance_to_max_pain_pct": -16.26,
+    "atm_strike": 860,
+    "atm_call_iv": 0.9185,
+    "atm_put_iv": 1.3909,
+    "atm_gamma": 0.0136,
+    "call_wall_near": {
+      "strike": 900,
+      "oi": 14725
+    },
+    "put_wall_near": {
+      "strike": 800,
+      "oi": 11180
+    },
+    "call_wall_all": {
+      "strike": 1000,
+      "oi": 15495
+    },
+    "put_wall_all": {
+      "strike": 420,
+      "oi": 25788
+    },
+    "top_call_oi": [
+      {
+        "strike": 1000,
+        "oi": 15495
+      },
+      {
+        "strike": 900,
+        "oi": 14725
+      },
+      {
+        "strike": 800,
+        "oi": 13536
+      },
+      {
+        "strike": 1500,
+        "oi": 10768
+      },
+      {
+        "strike": 1200,
+        "oi": 9092
+      }
+    ],
+    "top_put_oi": [
+      {
+        "strike": 420,
+        "oi": 25788
+      },
+      {
+        "strike": 400,
+        "oi": 11840
+      },
+      {
+        "strike": 170,
+        "oi": 11347
+      },
+      {
+        "strike": 600,
+        "oi": 11341
+      },
+      {
+        "strike": 800,
+        "oi": 11180
+      }
+    ],
+    "top_call_volume": [
+      {
+        "strike": 900,
+        "vol": 28677
+      },
+      {
+        "strike": 1000,
+        "vol": 22764
+      },
+      {
+        "strike": 850,
+        "vol": 18610
+      },
+      {
+        "strike": 950,
+        "vol": 15442
+      },
+      {
+        "strike": 840,
+        "vol": 14991
+      }
+    ],
+    "top_put_volume": [
+      {
+        "strike": 800,
+        "vol": 12785
+      },
+      {
+        "strike": 750,
+        "vol": 12302
+      },
+      {
+        "strike": 700,
+        "vol": 7637
+      },
+      {
+        "strike": 840,
+        "vol": 6999
+      },
+      {
+        "strike": 820,
+        "vol": 6845
       }
     ]
   }
