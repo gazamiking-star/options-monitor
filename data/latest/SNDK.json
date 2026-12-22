@@ -1,35 +1,43 @@
 {
   "symbol": "SNDK",
   "name": "Sandisk Corporation",
-  "spot": 91.85,
+  "spot": 85.9,
   "expiry": "2026-12-24",
-  "dte": 1.9,
-  "maxPain": 92.5,
-  "distance_to_max_pain_pct": 0.71,
-  "atm_strike": 91.88,
-  "atm_call_iv": 0.8623,
-  "atm_put_iv": 0.8457,
-  "atm_gamma": 0.0701,
+  "dte": 1.2,
+  "maxPain": 90.0,
+  "distance_to_max_pain_pct": 4.77,
+  "atm_strike": 86.25,
+  "atm_call_iv": 0.7778,
+  "atm_put_iv": 0.6489,
+  "atm_gamma": 0.105,
   "call_wall_all": {
     "strike": 100,
-    "oi": 11392
+    "oi": 12601
   },
   "put_wall_all": {
-    "strike": 87.5,
-    "oi": 3049
+    "strike": 85,
+    "oi": 3109
   },
   "call_wall_near": {
-    "strike": 100,
-    "oi": 11392
+    "strike": 87.5,
+    "oi": 9082
   },
   "put_wall_near": {
-    "strike": 87.5,
-    "oi": 3049
+    "strike": 85,
+    "oi": 3109
   },
   "top_call_oi": [
     {
       "strike": 100,
-      "oi": 11392
+      "oi": 12601
+    },
+    {
+      "strike": 87.5,
+      "oi": 9082
+    },
+    {
+      "strike": 90,
+      "oi": 8532
     },
     {
       "strike": 143.75,
@@ -38,81 +46,73 @@
     {
       "strike": 95,
       "oi": 6012
-    },
-    {
-      "strike": 90,
-      "oi": 5386
-    },
-    {
-      "strike": 105,
-      "oi": 5003
     }
   ],
   "top_put_oi": [
     {
-      "strike": 87.5,
-      "oi": 3049
+      "strike": 85,
+      "oi": 3109
     },
     {
       "strike": 80,
       "oi": 2874
     },
     {
+      "strike": 75,
+      "oi": 2810
+    },
+    {
       "strike": 55,
-      "oi": 2648
+      "oi": 2643
     },
     {
       "strike": 40,
       "oi": 2635
-    },
-    {
-      "strike": 118.75,
-      "oi": 2514
     }
   ],
   "top_call_volume": [
     {
       "strike": 90,
-      "vol": 20535
+      "vol": 7420
     },
     {
-      "strike": 100,
-      "vol": 14139
+      "strike": 85,
+      "vol": 5757
     },
     {
       "strike": 95,
-      "vol": 9798
+      "vol": 5457
     },
     {
-      "strike": 98.13,
-      "vol": 3188
+      "strike": 100,
+      "vol": 2477
     },
     {
-      "strike": 91.25,
-      "vol": 2481
+      "strike": 87,
+      "vol": 1694
     }
   ],
   "top_put_volume": [
     {
-      "strike": 80,
-      "vol": 4006
-    },
-    {
-      "strike": 87,
-      "vol": 3988
-    },
-    {
-      "strike": 88,
-      "vol": 2918
-    },
-    {
-      "strike": 90,
-      "vol": 2811
-    },
-    {
       "strike": 85,
-      "vol": 2437
+      "vol": 6978
+    },
+    {
+      "strike": 80,
+      "vol": 3014
+    },
+    {
+      "strike": 83,
+      "vol": 1872
+    },
+    {
+      "strike": 82,
+      "vol": 1158
+    },
+    {
+      "strike": 82.5,
+      "vol": 1051
     }
   ],
-  "captured_at_kst": "2026-12-22T11:49:05+09:00"
+  "captured_at_kst": "2026-12-23T04:48:35+09:00"
 }
