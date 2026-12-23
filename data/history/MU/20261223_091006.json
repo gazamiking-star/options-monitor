@@ -1,0 +1,118 @@
+{
+  "symbol": "MU",
+  "name": "Micron Technology, Inc.",
+  "spot": 773.915,
+  "expiry": "2026-12-23",
+  "dte": 0.5,
+  "maxPain": 790.0,
+  "distance_to_max_pain_pct": 2.08,
+  "atm_strike": 775,
+  "atm_call_iv": 0.6824,
+  "atm_put_iv": 0.6879,
+  "atm_gamma": 0.0204,
+  "call_wall_all": {
+    "strike": 880,
+    "oi": 3248
+  },
+  "put_wall_all": {
+    "strike": 760,
+    "oi": 1578
+  },
+  "call_wall_near": {
+    "strike": 880,
+    "oi": 3248
+  },
+  "put_wall_near": {
+    "strike": 760,
+    "oi": 1578
+  },
+  "top_call_oi": [
+    {
+      "strike": 880,
+      "oi": 3248
+    },
+    {
+      "strike": 800,
+      "oi": 2592
+    },
+    {
+      "strike": 850,
+      "oi": 2518
+    },
+    {
+      "strike": 1290,
+      "oi": 2378
+    },
+    {
+      "strike": 830,
+      "oi": 1905
+    }
+  ],
+  "top_put_oi": [
+    {
+      "strike": 760,
+      "oi": 1578
+    },
+    {
+      "strike": 770,
+      "oi": 1486
+    },
+    {
+      "strike": 670,
+      "oi": 1174
+    },
+    {
+      "strike": 675,
+      "oi": 1099
+    },
+    {
+      "strike": 765,
+      "oi": 1057
+    }
+  ],
+  "top_call_volume": [
+    {
+      "strike": 800,
+      "vol": 34134
+    },
+    {
+      "strike": 770,
+      "vol": 30929
+    },
+    {
+      "strike": 775,
+      "vol": 18448
+    },
+    {
+      "strike": 780,
+      "vol": 14720
+    },
+    {
+      "strike": 765,
+      "vol": 14213
+    }
+  ],
+  "top_put_volume": [
+    {
+      "strike": 770,
+      "vol": 18713
+    },
+    {
+      "strike": 750,
+      "vol": 16368
+    },
+    {
+      "strike": 765,
+      "vol": 14356
+    },
+    {
+      "strike": 760,
+      "vol": 13999
+    },
+    {
+      "strike": 740,
+      "vol": 12040
+    }
+  ],
+  "captured_at_kst": "2026-12-23T09:10:08+09:00"
+}
