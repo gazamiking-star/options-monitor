@@ -1,15 +1,15 @@
 {
   "symbol": "SNDK",
   "name": "Sandisk Corporation",
-  "spot": 86.52,
+  "spot": 85.44,
   "expiry": "2026-12-31",
-  "dte": 0.9,
-  "maxPain": 88.0,
-  "distance_to_max_pain_pct": 1.71,
-  "atm_strike": 86.5,
-  "atm_call_iv": 0.7988,
-  "atm_put_iv": 0.7773,
-  "atm_gamma": 0.1145,
+  "dte": 0.5,
+  "maxPain": 87.5,
+  "distance_to_max_pain_pct": 2.41,
+  "atm_strike": 85,
+  "atm_call_iv": 0.644,
+  "atm_put_iv": 0.6299,
+  "atm_gamma": 0.1907,
   "call_wall_all": {
     "strike": 150,
     "oi": 12288
@@ -37,11 +37,11 @@
     },
     {
       "strike": 100,
-      "oi": 10132
+      "oi": 10105
     },
     {
       "strike": 92,
-      "oi": 9985
+      "oi": 9853
     },
     {
       "strike": 95,
@@ -59,60 +59,60 @@
     },
     {
       "strike": 84,
-      "oi": 6236
+      "oi": 6222
     },
     {
       "strike": 80,
-      "oi": 6182
+      "oi": 5974
     },
     {
       "strike": 62.5,
-      "oi": 5090
+      "oi": 5094
     }
   ],
   "top_call_volume": [
     {
       "strike": 90,
-      "vol": 8110
-    },
-    {
-      "strike": 88,
-      "vol": 5336
+      "vol": 9724
     },
     {
       "strike": 87,
-      "vol": 3838
+      "vol": 5819
     },
     {
-      "strike": 100,
-      "vol": 2982
+      "strike": 88,
+      "vol": 4515
     },
     {
-      "strike": 87.5,
-      "vol": 2427
+      "strike": 89,
+      "vol": 2921
+    },
+    {
+      "strike": 95,
+      "vol": 2885
     }
   ],
   "top_put_volume": [
     {
       "strike": 85,
-      "vol": 3772
+      "vol": 4554
     },
     {
-      "strike": 86.5,
-      "vol": 2786
-    },
-    {
-      "strike": 80,
-      "vol": 2123
-    },
-    {
-      "strike": 86,
-      "vol": 1902
+      "strike": 90,
+      "vol": 3457
     },
     {
       "strike": 83,
-      "vol": 1406
+      "vol": 2265
+    },
+    {
+      "strike": 86,
+      "vol": 2246
+    },
+    {
+      "strike": 86.5,
+      "vol": 1510
     }
   ],
-  "captured_at_kst": "2026-12-30T10:45:51+09:00"
+  "captured_at_kst": "2026-12-31T05:02:54+09:00"
 }
