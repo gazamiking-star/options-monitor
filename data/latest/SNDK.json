@@ -1,118 +1,118 @@
 {
   "symbol": "SNDK",
   "name": "Sandisk Corporation",
-  "spot": 84.185,
-  "expiry": "2026-12-31",
-  "dte": 0.5,
-  "maxPain": 87.0,
-  "distance_to_max_pain_pct": 3.34,
+  "spot": 83.77,
+  "expiry": "2027-01-08",
+  "dte": 6.9,
+  "maxPain": 86.5,
+  "distance_to_max_pain_pct": 3.26,
   "atm_strike": 84,
-  "atm_call_iv": 0.1104,
-  "atm_put_iv": 0.3633,
-  "atm_gamma": 0.9945,
+  "atm_call_iv": 0.8208,
+  "atm_put_iv": 0.8047,
+  "atm_gamma": 0.0421,
   "call_wall_all": {
-    "strike": 150,
-    "oi": 12280
+    "strike": 100,
+    "oi": 8688
   },
   "put_wall_all": {
-    "strike": 88.75,
-    "oi": 8722
+    "strike": 65,
+    "oi": 3751
   },
   "call_wall_near": {
-    "strike": 90,
-    "oi": 9846
+    "strike": 95,
+    "oi": 3871
   },
   "put_wall_near": {
-    "strike": 88.75,
-    "oi": 8722
+    "strike": 80,
+    "oi": 3171
   },
   "top_call_oi": [
     {
-      "strike": 150,
-      "oi": 12280
-    },
-    {
       "strike": 100,
-      "oi": 9958
+      "oi": 8688
     },
     {
-      "strike": 90,
-      "oi": 9846
-    },
-    {
-      "strike": 92,
-      "oi": 9129
+      "strike": 110,
+      "oi": 4579
     },
     {
       "strike": 95,
-      "oi": 6258
+      "oi": 3871
+    },
+    {
+      "strike": 135,
+      "oi": 3663
+    },
+    {
+      "strike": 105,
+      "oi": 2158
     }
   ],
   "top_put_oi": [
     {
-      "strike": 88.75,
-      "oi": 8722
+      "strike": 65,
+      "oi": 3751
     },
     {
-      "strike": 85,
-      "oi": 8050
-    },
-    {
-      "strike": 84,
-      "oi": 6289
+      "strike": 70,
+      "oi": 3274
     },
     {
       "strike": 80,
-      "oi": 5845
+      "oi": 3171
     },
     {
-      "strike": 62.5,
-      "oi": 5077
+      "strike": 55,
+      "oi": 2565
+    },
+    {
+      "strike": 85,
+      "oi": 2520
     }
   ],
   "top_call_volume": [
     {
+      "strike": 90,
+      "vol": 5327
+    },
+    {
+      "strike": 95,
+      "vol": 4389
+    },
+    {
+      "strike": 100,
+      "vol": 3769
+    },
+    {
       "strike": 85,
-      "vol": 8216
+      "vol": 2881
     },
     {
       "strike": 86,
-      "vol": 7721
-    },
-    {
-      "strike": 83,
-      "vol": 3564
-    },
-    {
-      "strike": 84,
-      "vol": 3513
-    },
-    {
-      "strike": 86.25,
-      "vol": 3338
+      "vol": 1696
     }
   ],
   "top_put_volume": [
     {
       "strike": 85,
-      "vol": 11013
+      "vol": 9907
+    },
+    {
+      "strike": 75,
+      "vol": 2380
+    },
+    {
+      "strike": 80,
+      "vol": 2369
     },
     {
       "strike": 84,
-      "vol": 7212
+      "vol": 1503
     },
     {
-      "strike": 83,
-      "vol": 5265
-    },
-    {
-      "strike": 87,
-      "vol": 2443
-    },
-    {
-      "strike": 83.5,
-      "vol": 2440
+      "strike": 70,
+      "vol": 1070
     }
   ],
-  "captured_at_kst": "2027-01-01T05:24:22+09:00"
+  "captured_at_kst": "2027-01-01T10:30:06+09:00"
 }
