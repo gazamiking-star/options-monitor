@@ -3,13 +3,13 @@
   "name": "Sandisk Corporation",
   "spot": 83.77,
   "expiry": "2027-01-08",
-  "dte": 6.9,
+  "dte": 6.1,
   "maxPain": 86.5,
   "distance_to_max_pain_pct": 3.26,
   "atm_strike": 84,
   "atm_call_iv": 0.8208,
   "atm_put_iv": 0.8047,
-  "atm_gamma": 0.0421,
+  "atm_gamma": 0.0447,
   "call_wall_all": {
     "strike": 100,
     "oi": 8688
@@ -114,5 +114,5 @@
       "vol": 1070
     }
   ],
-  "captured_at_kst": "2027-01-01T10:30:06+09:00"
+  "captured_at_kst": "2027-01-02T05:40:14+09:00"
 }
