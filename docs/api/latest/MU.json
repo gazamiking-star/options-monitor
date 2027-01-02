@@ -3,12 +3,12 @@
   "name": "Micron Technology, Inc.",
   "spot": 680.03,
   "expiry": "2027-01-04",
-  "dte": 2.1,
+  "dte": 1.9,
   "maxPain": 710.0,
   "distance_to_max_pain_pct": 4.41,
   "atm_strike": 680,
   "atm_call_iv": null,
-  "atm_put_iv": 0.3826,
+  "atm_put_iv": 0.4418,
   "atm_gamma": null,
   "call_wall_all": {
     "strike": 750,
@@ -114,5 +114,5 @@
       "vol": 3836
     }
   ],
-  "captured_at_kst": "2027-01-02T05:40:15+09:00"
+  "captured_at_kst": "2027-01-02T10:49:03+09:00"
 }
